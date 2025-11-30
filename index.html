@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Адаптивні UI компоненти</title>
+    
+    <!-- CSS файли -->
+    <link rel="stylesheet" href="css/components/button.css">
+    <link rel="stylesheet" href="css/components/navigation.css">
+    <link rel="stylesheet" href="css/components/modal.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Навігація -->
+    <header>
+        <!-- Навігація буде створена JavaScript -->
+    </header>
+
+    <main class="container">
+        <h1>Демонстрація адаптивних UI компонентів</h1>
+        
+        <!-- Секція кнопок -->
+        <section class="demo-section">
+            <h2>Адаптивні кнопки</h2>
+            <div id="buttons-container" class="buttons-grid">
+                <!-- Кнопки будуть додані через JS -->
+            </div>
+        </section>
+
+        <!-- Секція модальних вікон -->
+        <section class="demo-section">
+            <h2>Модальні вікна</h2>
+            <button id="open-modal-btn" class="ui-button ui-button--primary">
+                Відкрити модальне вікно
+            </button>
+        </section>
+
+        <!-- Демонстраційна секція -->
+        <section class="demo-section">
+            <h2>Демонстрація всіх компонентів</h2>
+            <div class="buttons-grid">
+                <button id="test-all-btn" class="ui-button ui-button--primary">
+                    Тест всіх компонентів
+                </button>
+                <button id="success-modal-btn" class="ui-button ui-button--success">
+                    Success Modal
+                </button>
+                <button id="error-modal-btn" class="ui-button ui-button--danger">
+                    Error Modal
+                </button>
+            </div>
+        </section>
+
+        <!-- Секція інформації -->
+        <section class="demo-section">
+            <h2>Інформація про компоненти</h2>
+            <div class="info-grid">
+                <div style="padding: 20px; background: #f8f9fa; border-radius: 8px;">
+                    <h3> Адаптивність</h3>
+                    <p>Всі компоненти автоматично адаптуються під мобільні пристрої, планшети та десктопи.</p>
+                </div>
+                <div style="padding: 20px; background: #f8f9fa; border-radius: 8px;">
+                    <h3> Кастомізація</h3>
+                    <p>Компоненти легко налаштовуються через CSS змінні та параметри конфігурації.</p>
+                </div>
+                <div style="padding: 20px; background: #f8f9fa; border-radius: 8px;">
+                    <h3> Продуктивність</h3>
+                    <p>Ванильний JavaScript забезпечує високу продуктивність без зайвих залежностей.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- JavaScript файли -->
+    <script src="js/components/ButtonComponent.js"></script>
+    <script src="js/components/NavComponent.js"></script>
+    <script src="js/components/ModalComponent.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

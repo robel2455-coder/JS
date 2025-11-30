@@ -1,0 +1,120 @@
+/* Базовий стиль кнопки */
+.ui-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--padding-mobile);
+    border: none;
+    border-radius: var(--border-radius);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1;
+    text-decoration: none;
+    cursor: pointer;
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+    min-height: 44px; /* Мінімальний розмір для тач-інтерфейсу */
+}
+
+/* Варіанти кнопок */
+.ui-button--primary {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.ui-button--secondary {
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+.ui-button--success {
+    background-color: var(--success-color);
+    color: white;
+}
+
+.ui-button--danger {
+    background-color: var(--danger-color);
+    color: white;
+}
+
+.ui-button--outline {
+    background-color: transparent;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+}
+
+/* Стани кнопок */
+.ui-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.ui-button:active {
+    transform: translateY(0);
+}
+
+.ui-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.ui-button--loading {
+    color: transparent;
+}
+
+.ui-button--loading::after {
+    content: '';
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    border: 2px solid transparent;
+    border-top: 2px solid currentColor;
+    border-radius: 50%;
+    animation: button-spinner 0.8s linear infinite;
+}
+
+/* Анімація завантаження */
+@keyframes button-spinner {
+    from { transform: rotate(0turn); }
+    to { transform: rotate(1turn); }
+}
+
+/* Адаптивні розміри */
+@media (min-width: 768px) {
+    .ui-button {
+        padding: var(--padding-tablet);
+        font-size: 15px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .ui-button {
+        padding: var(--padding-desktop);
+        font-size: 16px;
+    }
+}
+
+/* Різні розміри кнопок */
+.ui-button--small {
+    padding: 8px 12px;
+    font-size: 12px;
+    min-height: 36px;
+}
+
+.ui-button--large {
+    padding: 16px 32px;
+    font-size: 18px;
+    min-height: 52px;
+}
+
+/* Іконки в кнопках */
+.ui-button--with-icon {
+    gap: 8px;
+}
+
+.ui-button__icon {
+    width: 16px;
+    height: 16px;
+}
